@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>الأذكار | تذكّر معي يا رفيق</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="back-link">← رجوع</a>
+    <h1 class="brand">الأذكار اليومية</h1>
+  </header>
+
+  <main class="wrap">
+    <section class="grid two">
+      <div class="card action">
+        <div class="card-title">🕊️ أذكار الصباح</div>
+        <button class="btn" id="show-morning">عرض الأذكار</button>
+      </div>
+      <div class="card action">
+        <div class="card-title">🌙 أذكار المساء</div>
+        <button class="btn" id="show-evening">عرض الأذكار</button>
+      </div>
+    </section>
+
+    <section id="adhkar-list" class="stack"></section>
+
+    <section class="grid two">
+      <div class="card action">
+        <div class="card-title">🏃‍♂️ تذكير الرياضة</div>
+        <p class="hint" id="sport-msg">جسدك أمانة، لا تُهمل حركتك.</p>
+        <div class="row">
+          <button class="btn" id="sport-done">أنجزت رياضتي اليوم</button>
+          <button class="btn outline" id="sport-nudge">ذكّرني الآن</button>
+        </div>
+        <p id="sport-status" class="badge"></p>
+      </div>
+
+      <div class="card action">
+        <div class="card-title">💧 شرب الماء</div>
+        <p class="hint">اضغط بعد كل كوب — الهدف 8 أكواب</p>
+        <div class="row">
+          <button class="btn" id="drink-water">شربت كوبًا</button>
+          <button class="btn outline" id="reset-water">تصفير لليوم</button>
+        </div>
+        <div id="water-progress" class="progress">
+          <div id="water-fill" class="fill" style="width:0%"></div>
+        </div>
+        <p id="water-status" class="badge"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="signature">مساحة طمأنينة … لمسة من <strong>رؤية</strong></div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

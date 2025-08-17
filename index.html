@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>تذكّر معي يا رفيق</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">تذكّر معي يا رفيق</h1>
+  </header>
+
+  <main class="wrap">
+    <section class="card soft">
+      <p class="from">من <strong>رؤية</strong></p>
+      <p id="motivation" class="motivation"></p>
+    </section>
+
+    <section class="grid two">
+      <a class="card action" href="adhkar.html">
+        <div class="card-title">🌞 الأذكار</div>
+        <div class="card-sub">صباحًا ومساءً — تُعرض عند الطلب</div>
+      </a>
+
+      <div class="card action" id="daily-ward">
+        <div class="card-title">📖 وِرد القرآن</div>
+        <div class="card-sub">سورة البقرة دائمًا + سورة اليوم</div>
+        <div class="ward-actions">
+          <button class="btn" id="open-baqara">اقرأ سورة البقرة</button>
+          <button class="btn outline" id="pick-daily-surah">سورة اليوم</button>
+        </div>
+        <p id="daily-surah-label" class="hint"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="signature">مساحة طمأنينة … لمسة من <strong>رؤية</strong></div>
+  </footer>
+
+  <!-- Modal لعرض السورة -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">القراءة</h3>
+        <button id="closeModal" class="icon-btn" aria-label="إغلاق">×</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="surahFrame" title="Surah" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
